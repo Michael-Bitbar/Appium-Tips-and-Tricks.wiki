@@ -1,0 +1,3 @@
+If FB is not installed, there are two possible routes the test can go. For older versions of Android, Appium can login via the web. On Android 4.4+, Appium should be able to log into Facebook via FB Lite. For more details, see FB’s developer notes: https://developers.facebook.com/docs/facebook-login/android.
+
+Facebook login function, which will take care most of Facebook version when logging in, otherwise similar as guest login. Remove Facebook access token a function which will first read Facebook access token and user id and then posts to "https://graph.facebook.com/v2.7/" + user + "/permissions?method=delete&access_token=" + token and users needs to login again. This helps if native Facebook app is installed to device.
